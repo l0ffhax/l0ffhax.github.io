@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#F1F3FA" />
+    <title>l0ffhax: small games, made with care</title>
+    <meta name="description" content="Calm, clever games for your phone. Meet Znixx, the daily snake puzzle, with more on the way." />
+    <link rel="icon" href="znixx/icon.png" type="image/png" />
+    <style>
+      /* Same light studio look as the Znixx pages (znixx/index.html). */
+      :root { --ink: #1f2547; --muted: #5e678c; --line: rgba(31, 37, 71, 0.1); --primary: #1a66d9; --primary-rgb: 26, 102, 217;
+        --brand: linear-gradient(120deg, #1a66d9, #2837be 55%, #7b23d6); --card: rgba(255, 255, 255, 0.72); }
+      * { box-sizing: border-box; }
+      body { margin: 0; color: var(--ink); font: 18px/1.55 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+        background: radial-gradient(120% 70% at 50% 0%, #f1f3fa 0%, #e3e7f4 50%, #c9d1ea 100%) fixed; }
+      a { color: var(--primary); }
+      .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+
+      header { padding: 72px 0 40px; text-align: center; }
+      .studio { font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; font-size: 14px; color: var(--muted); margin: 0 auto 18px; }
+      header h1 { font-size: clamp(36px, 6vw, 58px); line-height: 1.08; margin: 0 auto 18px; max-width: 14em; font-weight: 800; letter-spacing: -0.01em; }
+      header h1 span { background: linear-gradient(90deg, #13a9d6, #1a66d9, #2837be, #7b23d6); -webkit-background-clip: text; background-clip: text; color: transparent; }
+      header p { margin: 0 auto; max-width: 34em; color: var(--muted); font-size: 19px; }
+
+      h2.section { font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 32px 0 16px; }
+
+      /* One card per app. To add an app: copy an <article class="app">, change the text, icon and links. */
+      .app { background: var(--card); border: 1px solid var(--line); border-radius: 28px; padding: 32px;
+        box-shadow: 0 20px 50px rgba(31, 37, 71, 0.1); display: grid; grid-template-columns: 1.1fr 1fr; gap: 32px; align-items: center; }
+      .app-head { display: flex; align-items: center; gap: 18px; margin-bottom: 16px; }
+      .app-head img { width: 76px; height: 76px; border-radius: 18px; box-shadow: 0 10px 24px rgba(31, 37, 71, 0.18); }
+      .app h3 { margin: 0; font-size: 30px; line-height: 1.1; }
+      .app .kind { margin: 2px 0 0; color: var(--muted); font-size: 16px; }
+      .app .pitch { font-size: 21px; font-weight: 700; margin: 0 0 12px; }
+      .app p { margin: 0 0 16px; color: var(--muted); }
+      .app ul { list-style: none; padding: 0; margin: 0 0 24px; }
+      .app li { padding: 8px 0 8px 30px; position: relative; border-top: 1px solid var(--line); }
+      .app li::before { content: ''; position: absolute; left: 4px; top: 16px; width: 12px; height: 12px; border-radius: 3px; background: var(--brand); transform: rotate(45deg); }
+      .app li b { color: var(--ink); }
+      .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+      .badge { display: inline-block; padding: 12px 22px; border-radius: 999px; background: var(--brand); color: #fff; font-weight: 700; text-decoration: none;
+        box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.12), 0 10px 26px rgba(var(--primary-rgb), 0.32); }
+      .shots { display: flex; justify-content: center; gap: 12px; }
+      .shots img { width: 31%; max-width: 160px; border-radius: 18px; box-shadow: 0 14px 30px rgba(31, 37, 71, 0.2); }
+      .shots img:nth-child(2) { transform: translateY(-16px); }
+
+      .next { margin-top: 20px; border: 2px dashed rgba(31, 37, 71, 0.18); border-radius: 28px; padding: 26px 32px; text-align: center; color: var(--muted); }
+      .next b { color: var(--ink); }
+
+      footer { padding: 56px 0 40px; text-align: center; color: var(--muted); font-size: 15px; }
+      footer a { margin: 0 8px; }
+
+      @media (max-width: 760px) {
+        header { padding: 48px 0 28px; }
+        .app { grid-template-columns: 1fr; padding: 24px; gap: 24px; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <p class="studio">l0ffhax</p>
+        <h1>Small games that are <span>a joy to pick up</span></h1>
+        <p>Calm, clever games for your phone. Each one is easy to learn, satisfying to master and fair to play: no account, no pressure, no nonsense.</p>
+      </header>
+
+      <main>
+        <h2 class="section">Our games</h2>
+
+        <article class="app" id="znixx">
+          <div>
+            <div class="app-head">
+              <img src="znixx/icon.png" alt="Znixx icon" />
+              <div>
+                <h3>Znixx</h3>
+                <p class="kind">Daily snake puzzle · Android</p>
+              </div>
+            </div>
+            <p class="pitch">Twist the snake into shape.</p>
+            <p>Hold a snake of 24 wedges in your hands and turn its joints until it matches the target. It takes seconds to learn and a long time to put down.</p>
+            <ul>
+              <li><b>A new shape every day.</b> Everyone gets the same puzzle. Keep your streak and share your score without spoilers.</li>
+              <li><b>A 70-stage story</b> that grows with you, from gentle to fiendish.</li>
+              <li><b>Hundreds of levels:</b> swans, fish, crowns, bridges, letters and more.</li>
+              <li><b>Free build.</b> Invent your own shapes and dare friends to copy them.</li>
+            </ul>
+            <div class="cta">
+              <span class="badge">Coming soon to Google Play</span>
+              <a href="znixx/">More about Znixx</a>
+            </div>
+          </div>
+          <div class="shots">
+            <img src="img/znixx-daily.webp" alt="Znixx daily puzzle, mid-solve" width="480" height="853" loading="lazy" />
+            <img src="img/znixx-story.webp" alt="Znixx story mode" width="480" height="853" loading="lazy" />
+            <img src="img/znixx-casual.webp" alt="Znixx free-build mode" width="480" height="853" loading="lazy" />
+          </div>
+        </article>
+
+        <div class="next">
+          <b>More games are on the way.</b> Each new one will appear here first.
+        </div>
+      </main>
+
+      <footer>
+        <a href="znixx/">Znixx</a> · <a href="znixx/privacy/">Znixx privacy policy</a>
+        <p>© 2026 l0ffhax</p>
+      </footer>
+    </div>
+  </body>
+</html>

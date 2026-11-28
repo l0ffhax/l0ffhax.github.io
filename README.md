@@ -3,6 +3,13 @@
 Public web pages, served by GitHub Pages at https://l0ffhax.github.io/ (Settings → Pages: deploy
 from branch `main`, folder `/`).
 
+## Home page
+
+`index.html` is the landing page at https://l0ffhax.github.io/: one card per app, plus a
+"more on the way" note. To add an app, copy an `<article class="app">` block and change its text,
+icon, screenshots (in `img/`, about 480 px wide WebP) and links. Unlike the app pages, the home
+page is written here, not in an app repository.
+
 ## Znixx
 
 | File                       | Published at                             | Used for                                   |
